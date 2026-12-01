@@ -2,6 +2,7 @@
 
 ## locationchoicedatajp 0.0.0.9000
 
+- Updated the maintainer email address to <dev@uchidamizuki.com>.
 - Initial package infrastructure
   ([\#2](https://github.com/UchidaMizuki/locationchoicedatajp/issues/2)).
 - [`census_city_centroid_get()`](https://uchidamizuki.github.io/locationchoicedatajp/reference/census_city_centroid_get.md)
