@@ -2,7 +2,7 @@ Package: locationchoicedatajp
 Title: Open Data for Location Choice Models in Japan
 Version: 0.0.0.9000
 Authors@R:
-    person("Mizuki", "Uchida", , "uchidamizuki@vivaldi.net", role = c("aut", "cre"))
+    person("Mizuki", "Uchida", , "dev@uchidamizuki.com", role = c("aut", "cre"))
 Description: Provides reproducible pipelines that build analysis-ready
     tables for estimating household and firm location choice models in
     Japan from open data published by the national government. Data are

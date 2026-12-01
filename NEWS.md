@@ -1,5 +1,6 @@
 # locationchoicedatajp 0.0.0.9000
 
+* Updated the maintainer email address to dev@uchidamizuki.com.
 * Initial package infrastructure (#2).
 * `census_city_centroid_get()` returns the population centroids of municipalities published by the Statistics Bureau for 2015 and 2020 as `sf` points, the representative points for distances, and `census_city_centroid_target()` declares them as a target (#8).
 * `census_commuting_get()` returns the flows of employed persons or students between municipalities from the Population Census of 2020, by sex and place of work or school (at home, outside the home, another municipality, unknown), with zero flows kept, and `census_commuting_target()` declares them as a target (#6).
